@@ -13,16 +13,16 @@ authors:
     affiliation: '1'
   - name: Kristofor Pas
     orcid: 0000-0003-3751-0867
-    affiliation: '1'
+    affiliation: '3'
   - name: Ivan Medri
     orcid: 0000-0003-2419-2193
     affiliation: '1'
   - name: Naqib Sad Pathan
     orcid: 0000-0002-1571-8221
-    affiliation: '1'
+    affiliation: '3'
   - name: Natasha Ironside
     orcid: 0009-0006-3130-5829
-    affiliation: '1'
+    affiliation: '4'
   - name: Shinjini Kundu
     orcid: 0000-0003-4930-1851
     affiliation: '2'
@@ -30,12 +30,16 @@ authors:
     affiliation: '1'
 
 affiliations:
-  - name: University of Virginia
+  - name: George Washington University
     index: 1
   - name: Washington University in St. Louis 
     index: 2
+  - name: University of Virginia
+    index: 3
+  - name: University of Illinois Chicago
+    index: 4
 
-date: 10 June 2026
+date: 7 December 2026
 bibliography: paper.bib
 
 
@@ -85,7 +89,7 @@ where $f^{-1}$ stands for the inverse of deformation field $f$ and $D_{f^{-1}}(\
 
 # Research impact statement
 
-The open source license the software is released under the GNU General Public License (GPL), the tutorial of this project is available on \url{https://github.com/rohdelab/PyTransKit/blob/master/tutorials/17_tutorial_3DTBM.ipynb}. Over the past three months, PyTransKit has received 46 Git clones and 236 downloads; in 2025, it recorded 556 clones and 2,820 downloads.
+The open source license the software is released under the GNU General Public License (GPL), the tutorial of this project is available on \url{https://github.com/rohdelab/PyTransKit/blob/master/tutorials/17_tutorial_3DTBM.ipynb}. In 2025, PyTransKit recorded 556 clones and 2,820 downloads. 3D-TBM has been applied in scientific research, with published work including studies on hematoma expansion prediction[@ironside2026regional].
 
 # AI usage disclosure
 
