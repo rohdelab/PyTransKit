@@ -42,6 +42,8 @@ Introduction [video](https://youtu.be/t9kyuBFJDDQ)
 ### CLOT
 - Continuous Linear Optimal Transport Transform (CLOT) tutorial [[notebook](https://github.com/rohdelab/PyTransKit/blob/master/tutorials/07_tutorial_clot.ipynb)] [[nbviewer](https://nbviewer.jupyter.org/github/rohdelab/PyTransKit/blob/master/tutorials/07_tutorial_clot.ipynb)]
 - Continuous Linear Optimal Transport Transform 3D tutorial [[notebook](https://github.com/rohdelab/PyTransKit/blob/master/tutorials/18_tutorial_clot3d.ipynb)] [[nbviewer](https://nbviewer.jupyter.org/github/rohdelab/PyTransKit/blob/master/tutorials/18_tutorial_clot3d.ipynb)]
+### Discrete CDT
+- Discrete Cumulative Distribution Transform [Matlab code] 
 
 ## Applications
 
